@@ -1,223 +1,133 @@
-body {
-    margin: 0;
-    overflow: hidden;
-  }
-  
-  img {
-    position: absolute;
+body
+  { margin: 0;
+    overflow-x: hidden;
+    overflow-y: auto; }
+
+img
+  { position: absolute;
     object-fit: cover;
-    display: block;
-  }
-  
-  .day   
-    { 
-        left: 0;
-        top: 0; width: 47.53vw; 
-        height: 64.12vw;
-    }
+    display: block; }
 
-  .beach 
-    { 
-        left: 47.53vw; 
-        top: 0; width: 52.47vw; 
-        height: 64.12vw; 
-    }
+.day
+  { left: 0;
+    top: 0;
+    width: 47.53vw;
+    height: 64.12vw; }
 
-  .night
-    { 
-        left: 5.24vw;  
-        top: 5.24vw; 
-        width: 34.61vw; 
-        height: 40.71vw; 
-    }
+.beach
+  { left: 47.53vw;
+    top: 0;
+    width: 52.47vw;
+    height: 64.12vw; }
 
-  .cloud 
-    { 
-        left: 53.84vw; 
-        top: 5.24vw; 
-        width: 38.68vw; 
-        height: 41.73vw; 
-    }
+.night
+  { left: 5.24vw;
+    top: 5.24vw;
+    width: 34.61vw;
+    height: 40.71vw; }
 
-    @media (max-width: 768px) 
-    {
-        body {height: 257vw;}
-      
-        .day   
-        { 
-            left: 0;
-            top: 0;     
-            width: 100vw; 
-            height: 135vw; 
-        }
+.cloud
+  { left: 53.84vw;
+    top: 5.24vw;
+    width: 38.68vw;
+    height: 41.73vw; }
 
-        .night 
-        { 
-            left: 11vw; 
-            top: 11vw;  
-            width: 73vw;  
-            height: 86vw; 
-        }
-      
-        .beach 
-        { 
-            left: 0;    
-            top: 135vw; 
-            width: 100vw; 
-            height: 122vw; 
-        }
+@media (max-width: 768px), (max-aspect-ratio: 156/100)
+  {
+    body.page1
+      { height: 257vw; }
 
-        .cloud 
-        { 
-            left: 12vw; 
-            top: 145vw; 
-            width: 74vw; 
-            height: 79vw; 
-        }
+    .day
+      { left: 0;
+        top: 0;
+        width: 100vw;
+        height: 135vw; }
 
-    }
+    .night
+      { left: 11vw;
+        top: 11vw;
+        width: 73vw;
+        height: 86vw; }
 
-    
-body.page2 {
-  height: 56.25vw;   
-}
+    .beach
+      { left: 0;
+        top: 135vw;
+        width: 100vw;
+        height: 122vw; }
 
-.day2 {
-  left: 0;
-  top: 0;
-  width: 100vw;
-  height: 56.25vw;
-}
-
-.night2 {
-  left: 18.02vw;        
-  top: 8.33vw;          
-  width: 66.61vw;       
-  height: 40.26vw;      
-}
-
-@media (max-width: 768px) {
-  body.page2 { height: 150vw; }
-
-  .day2 {
-      left: 0;
-      top: 0;
-      width: 100vw;
-      height: 150vw;
+    .cloud
+      { left: 12vw;
+        top: 145vw;
+        width: 74vw;
+        height: 79vw; }
   }
 
-  .night2 {
-      left: 10vw;
-      top: 40vw;
-      width: 80vw;
-      height: 48.4vw;
-  }
-}
-
-body.page3 body.page3 {
-  height: 56.25vw;
-}
-
-.night3 {
-  left: 0;
-  top: 0;
-  width: 100vw;
-  height: 56.25vw;
-}
-
-.day3 {
-  left: 19.79vw;     
-  top: 8.28vw;          
-  width: 62.86vw;       
-  height: 40.26vw;      
-}
-
-@media (max-width: 768px) {
-  body.page3 { height: 150vw; }
-
-  .night3 {
-    left: 0;
+.day2
+  { left: 0;
     top: 0;
     width: 100vw;
-    height: 150vw;
+    height: 100vh; }
+
+.night2
+  { left: 18.02vw;
+    top: 14.81vh;
+    width: 66.61vw;
+    height: 71.57vh; }
+
+.night3
+  { left: 0;
+    top: 0;
+    width: 100vw;
+    height: 100vh; }
+
+.day3
+  { left: 19.79vw;
+    top: 14.72vh;
+    width: 62.86vw;
+    height: 71.57vh; }
+
+.cloud4
+  { left: 0;
+    top: 0;
+    width: 100vw;
+    height: 75vh; }
+
+.sand4
+  { left: 0;
+    top: 75vh;
+    width: 100vw;
+    height: 25vh; }
+
+.sea5
+  { left: 0;
+    top: 0;
+    width: 100vw;
+    height: 71vh; }
+
+.wave5
+  { left: 0;
+    top: 71vh;
+    width: 100vw;
+    height: 29vh; }
+
+@media (max-width: 768px)
+  {
+    .night2
+      { left: 10vw;
+        top: 34vh;
+        width: 80vw;
+        height: 32vh; }
+
+    .day3
+      { left: 10vw;
+        top: 33vh;
+        width: 80vw;
+        height: 34vh; }
+
+    .sea5
+      { height: 67vh; }
+
+    .wave5
+      { top: 67vh;
+        height: 33vh; }
   }
-
-  .day3 {
-    left: 10vw;
-    top: 40vw;
-    width: 80vw;
-    height: 51.2vw;    
-  }
-}
-
-body.page4 {
-  height: 56.25vw;     
-}
-
-.cloud4 {
-  left: 0;
-  top: 0;
-  width: 100vw;
-  height: 42.19vw;     
-}
-
-.sand4 {
-  left: 0;
-  top: 42.19vw;         
-  width: 100vw;
-  height: 14.06vw;      
-}
-
-@media (max-width: 768px) {
-  body.page4 { height: 150vw; }
-
-  .cloud4 {
-      left: 0;
-      top: 0;
-      width: 100vw;
-      height: 112vw;
-  }
-
-  .sand4 {
-      left: 0;
-      top: 112vw;
-      width: 100vw;
-      height: 38vw;
-  }
-}
-
-body.page5 {
-  height: 56.25vw;     
-}
-
-.sea5 {
-  left: 0;
-  top: 0;
-  width: 100vw;
-  height: 39.95vw;      
-}
-
-.wave5 {
-  left: 0;
-  top: 39.95vw;         
-  width: 100vw;
-  height: 16.3vw;       
-}
-
-@media (max-width: 768px) {
-  body.page5 { height: 150vw; }
-
-  .sea5 {
-      left: 0;
-      top: 0;
-      width: 100vw;
-      height: 100vw;
-  }
-
-  .wave5 {
-      left: 0;
-      top: 100vw;
-      width: 100vw;
-      height: 50vw;
-  }
-}
